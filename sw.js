@@ -1,4 +1,4 @@
-const CACHE='borun-craft-v5';
+const CACHE='borun-craft-v6';
 const FILES=['./','./index.html','./manifest.json'];
 
 self.addEventListener('install',event=>{
