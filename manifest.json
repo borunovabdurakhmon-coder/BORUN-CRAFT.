@@ -1,0 +1,9 @@
+{
+  "name": "BORUN CRAFT",
+  "short_name": "BORUN CRAFT",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#17251b",
+  "theme_color": "#17251b",
+  "orientation": "landscape"
+}
